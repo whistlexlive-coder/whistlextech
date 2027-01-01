@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://whistlextech.ca/sitemap.xml
